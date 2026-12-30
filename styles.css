@@ -59,8 +59,8 @@ body { background: #08090c; font-family: 'Inter', -apple-system, BlinkMacSystemF
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 32px;
-    height: 32px;
+    width: 36px;
+    height: 36px;
     border-radius: 50%;
     box-shadow: inset 0 0 0 1px var(--mh-line);
     color: #d6d9dd;
@@ -218,6 +218,15 @@ body { background: #08090c; font-family: 'Inter', -apple-system, BlinkMacSystemF
     background: rgba(34, 211, 238, 0.045);
     box-shadow: inset 0 0 0 1px rgba(34, 211, 238, 0.18);
     text-align: center;
+}
+.mh-sessions {
+    margin: 0 0 10px;
+    color: #fff;
+    font-family: var(--mh-display);
+    font-size: clamp(30px, 7.4vw, 46px);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
 }
 .mh-book-line { margin: 0 0 18px; color: var(--mh-muted); font-size: 14px; line-height: 1.7; }
 .mh-btn {
